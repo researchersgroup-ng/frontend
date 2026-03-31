@@ -1,0 +1,129 @@
+/* 
+  Global Styles & Design Tokens
+*/
+
+:root {
+  /* Color Palette */
+  --primary-sage: #4F7942;
+  --header-midnight: #2C3E50;
+  --bg-mint-grey: #F0F4F2;
+  --text-dark: #2C3E50;
+  --text-light: #FFFFFF;
+  --accent-mint: #E8F5E9;
+
+  /* Spacing */
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 2rem;
+  --max-width: 1200px;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-mint-grey);
+  color: var(--text-dark);
+  line-height: 1.6;
+  overflow-x: hidden;
+  /* Prevent horizontal scroll on mobile */
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  /* Increased padding for better mobile safe area */
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+  transition: var(--transition-fast);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Scrollbar styling for premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-mint-grey);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-sage);
+}
+
+/* Responsive Table Wrapper */
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Mobile Responsive Table to Cards */
+@media (max-width: 768px) {
+  .schedule-table, .schedule-table tbody, .schedule-table tr, .schedule-table td {
+      display: block;
+      width: 100%;
+  }
+  
+  .schedule-table thead {
+      display: none;
+  }
+  
+  .schedule-table tr {
+      margin-bottom: 20px;
+      border: 1px solid #ecf0f1;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  }
+  
+  .schedule-table td {
+      border: none;
+      border-bottom: 1px solid #ecf0f1;
+      padding: 12px 15px 12px 130px !important;
+      position: relative;
+      text-align: right;
+      min-height: 40px;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+  }
+  
+  .schedule-table td::before {
+      content: attr(data-label);
+      position: absolute;
+      left: 15px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 100px;
+      font-weight: bold;
+      text-align: left;
+      color: var(--header-midnight);
+  }
+  
+  .schedule-table td:last-child {
+      border-bottom: none;
+  }
+}

@@ -1,0 +1,120 @@
+.main-header {
+    background-color: var(--header-midnight);
+    color: var(--text-light);
+    padding: 2rem 0; /* Reduced padding for more professional look */
+    border-bottom: 4px solid var(--primary-sage);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.auth-menu {
+    display: flex;
+    align-items: center;
+}
+
+/* User Info & Role Tag */
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.welcome-text {
+    font-size: 0.9rem;
+    color: var(--text-light);
+}
+
+.role-tag {
+    background: linear-gradient(135deg, var(--primary-sage), #6da05b);
+    color: var(--header-midnight);
+    padding: 3px 10px;
+    border-radius: 20px; /* Pill shape for modern feel */
+    font-size: 0.7rem;
+    font-weight: 800;
+    margin-left: 8px;
+    box-shadow: 0 0 10px rgba(79, 121, 66, 0.4);
+}
+
+/* Auth Buttons */
+.logout-btn {
+    background-color: transparent;
+    border: 2px solid var(--primary-sage);
+    color: var(--primary-sage);
+    padding: 8px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.logout-btn:hover {
+    background-color: var(--primary-sage);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(79, 121, 66, 0.3);
+}
+
+.login-link {
+    color: var(--text-light);
+    text-decoration: none;
+    font-size: 0.9rem;
+    padding: 6px 16px;
+    border: 1px solid var(--primary-sage);
+    border-radius: 4px;
+}
+
+.logo a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.logo h1 {
+    font-size: 1.4rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover h1 {
+    transform: scale(1.02);
+}
+
+.logo span {
+    font-weight: 700;
+    color: var(--primary-sage);
+}
+
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+    .main-header {
+        padding: 1.5rem 0;
+    }
+
+    .header-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .logo h1 {
+        font-size: 1.2rem;
+    }
+
+    .user-info {
+        flex-direction: column;
+        gap: 12px;
+        background: rgba(255, 255, 255, 0.05);
+        padding: 15px;
+        border-radius: 12px;
+        width: 100%;
+    }
+
+    .welcome-text {
+        text-align: center;
+    }
+}

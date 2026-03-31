@@ -1,0 +1,112 @@
+.student-schedule-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+.student-schedule-container h2 {
+    text-align: center;
+    color: var(--header-midnight);
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.student-schedule-container p {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin: 3rem 0;
+    flex-wrap: wrap;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.filter-group label {
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.filter-group select {
+    padding: 12px 20px;
+    border: 2px solid transparent;
+    background: rgba(0, 0, 0, 0.04);
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    width: 240px;
+    transition: all 0.2s ease;
+}
+
+.filter-group select:focus {
+    background: white;
+    border-color: var(--primary-sage);
+    box-shadow: 0 0 0 4px rgba(79, 121, 66, 0.1);
+}
+
+.schedule-display {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.schedule-display h3 {
+    text-align: center;
+    font-size: 1.4rem;
+    color: var(--header-midnight);
+    margin-bottom: 2rem;
+}
+
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.schedule-table th,
+.schedule-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.schedule-table th {
+    background: var(--bg-mint-grey);
+    padding: 15px;
+    font-weight: 700;
+    color: var(--header-midnight);
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+}
+
+.schedule-table td {
+    padding: 18px 15px;
+    border-bottom: 1px solid rgba(0,0,0,0.03);
+}
+
+.schedule-table tr:hover {
+    background-color: var(--accent-mint);
+}
+
+.instruction,
+.no-data {
+    text-align: center;
+    font-style: italic;
+    color: #7f8c8d;
+    margin-top: 20px;
+}
